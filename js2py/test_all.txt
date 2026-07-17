@@ -1,0 +1,18 @@
+function calculateScore(a, b) {
+    let base = a * b;
+    if (base > 100) {
+        return base + 10;
+    } else {
+        return base;
+    }
+}
+
+let limit = 5;
+for (let i = 0; i < limit; i++) {
+    let result = calculateScore(i, 20);
+    print(result);
+}
+
+if (limit > 5) {
+    print(1);
+}
